@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>State Store - Catalogue Vitrine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR FIXE ===== -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <h1 class="logo">State Store</h1>
+        <ul class="nav-links">
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#catalogue">Catalogue</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#cart">Panier <span id="cartCount">0</span></a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== HEADER ===== -->
+    <header id="home" class="hero">
+      <div>
+        <h2>Bienvenue chez State Store</h2>
+        <p>Vêtements, accessoires, électronique et plus encore.</p>
+      </div>
+      <a href="#catalogue" class="btn-main">Voir le catalogue</a>
+    </header>
+
+    <main>
+      <!-- ===== BARRE DE RECHERCHE ===== -->
+      <section id="catalogue">
+        <div class="filters">
+          <input type="text" id="search" placeholder="Rechercher un produit..." />
+          <select id="category"></select>
+        </div>
+
+        <!-- ===== GRILLE DES PRODUITS ===== -->
+        <div class="grid" id="productGrid"></div>
+      </section>
+
+      <!-- ===== PANIER ===== -->
+      <section id="cart" class="cart-section">
+        <h2>🛒 Votre panier</h2>
+        <div id="cartItems"></div>
+        <div class="cart-buttons">
+          <button onclick="sendToWhatsApp()" class="btn-main">
+            Envoyer la commande sur WhatsApp
+          </button>
+          <button onclick="clearCart()" class="btn-clear">Vider le panier</button>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section id="contact" class="contact-section">
+        <h2>Contact & commandes</h2>
+        <p>Envoyez un message WhatsApp pour commander ou poser vos questions.</p>
+        <a href="https://wa.me/000000000" class="btn-main">Message WhatsApp</a>
+      </section>
+
+      <!-- ===== À PROPOS ===== -->
+      <section id="about" class="about-section">
+        <h2>À propos</h2>
+        <p>
+          State Store est une boutique en ligne qui vous propose des articles
+          vestimentaires, accessoires, électroniques et bientôt des services multiples. 
+          Nous mettons l’accent sur la qualité, la rapidité et la satisfaction client.
+        </p>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h3>À propos</h3>
+          <p>
+            State Store — Votre boutique de confiance pour des produits variés et de qualité.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>Email : contact@statestore.com</p>
+          <p>Téléphone : +33 6 00 00 00 00</p>
+          <p>Adresse : 123 Rue du Commerce, Paris</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#">Livraison rapide</a></li>
+            <li><a href="#">Retouches sur mesure</a></li>
+            <li><a href="#">Support client 7j/7</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Suivez-nous</h3>
+          <ul class="social-links">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> State Store — Tous droits réservés.</p>
+        <p>
+          <a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
